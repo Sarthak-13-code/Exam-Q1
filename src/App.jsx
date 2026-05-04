@@ -1,7 +1,7 @@
-import Parent from "./Parent";
+import Q2 from "./Q2/Q2";
 
 function App() {
-  return <Parent />;
+  return <Q2 />;
 }
 
 export default App;
